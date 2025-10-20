@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- META TAGS -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Heladería Kreisel Supra - Helados artesanales premium de la más alta calidad">
+  <meta name="keywords" content="helados, artesanales, premium, malteadas, toppings, León, Nicaragua">
+  <meta name="author" content="Heladería Kreisel Supra">
+  
+  <!-- TÍTULO -->
+  <title>Heladería Kreisel Supra - Helados Artesanales Premium</title>
+  
+  <!-- FAVICON -->
+  <link rel="icon" href="imagenes/logo-ks.svg" type="image/svg+xml">
+  
+  <!-- CSS EXTERNOS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- NAVEGACIÓN PRINCIPAL -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+        <img src="imagenes/logo-ks.svg" alt="Logo" width="32" height="32">
+        <span class="fw-bold">Kreisel Supra</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#inicio">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#menu">Menú</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#galeria-helados">Galería</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#toppings">Toppings</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#precios">Precios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#sobre-nosotros">Sobre Nosotros</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#ubicacion">Ubicación</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="inicio" class="hero-section py-5">
+    <div class="container">
+      <div class="row align-items-center min-vh-50">
+        <div class="col-lg-6">
+          <h1 class="display-4 fw-bold mb-4">Heladería Kreisel Supra</h1>
+          <p class="lead mb-4">Helados artesanales de la más alta calidad, elaborados con ingredientes frescos y naturales. Una experiencia única que deleita todos los sentidos.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="#menu" class="btn btn-light btn-lg">Ver Menú</a>
+            <a href="#galeria-helados" class="btn btn-outline-light btn-lg">Ver Helados</a>
+            <a href="#ubicacion" class="btn btn-outline-light btn-lg">Visítanos</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="imagenes/logo-ks.svg" alt="Heladería Kreisel Supra" class="img-fluid" style="max-height: 300px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE MENÚ -->
+  <section id="menu" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">Nuestro Menú</h2>
+      
+      <!-- Helados -->
+      <div class="row mb-5">
+        <div class="col-12">
+          <h3 class="h4 mb-4 text-primary">Helados Artesanales</h3>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge price-badge text-white">$2.50</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+              <h5 class="card-title">Vainilla Premium</h5>
+              <p class="card-text">Helado de vainilla hecho con extracto natural de Madagascar, cremoso y delicioso.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge price-badge text-white">$2.50</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge price-badge text-white">$2.75</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+              <h5 class="card-title">Chocolate Belga</h5>
+              <p class="card-text">Rico helado de chocolate con cacao belga premium, perfecto para los amantes del chocolate.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge price-badge text-white">$2.75</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge price-badge text-white">$2.50</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+              <h5 class="card-title">Fresa Natural</h5>
+              <p class="card-text">Helado de fresa preparado con frutas frescas de temporada, sabor auténtico y natural.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge price-badge text-white">$2.50</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge price-badge text-white">$2.50</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+              <h5 class="card-title">Menta Chocolate</h5>
+              <p class="card-text">Combinación perfecta de menta fresca con trozos de chocolate, refrescante y delicioso.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge price-badge text-white">$3.00</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge price-badge text-white">$2.75</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+              <h5 class="card-title">Cookies & Cream</h5>
+              <p class="card-text">Helado de vainilla con trozos de galletas oreo, textura crujiente y sabor irresistible.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge price-badge text-white">$3.25</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="badge price-badge text-white">$2.50</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+              <h5 class="card-title">Dulce de Leche</h5>
+              <p class="card-text">Helado cremoso de dulce de leche, sabor tradicional que nunca pasa de moda.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="badge price-badge text-white">$2.75</span>
+                <small class="text-muted">Porción individual</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ÁLBUM DE FOTOS DE HELADOS -->
+  <section id="galeria-helados" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">Nuestros Helados</h2>
+      
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card shadow-sm">
+            <img src="imagenes/helado-vainilla.jpg" class="card-img-top" alt="Helado de Vainilla Premium" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="card-title">Vainilla Premium</h6>
+              <p class="card-text small">Cremoso helado de vainilla con extracto natural</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="card shadow-sm">
+            <img src="imagenes/helado-chocolate.jpeg" class="card-img-top" alt="Helado de Chocolate Belga" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="card-title">Chocolate Belga</h6>
+              <p class="card-text small">Rico helado de chocolate con cacao premium</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="card shadow-sm">
+            <img src="imagenes/helado-de-cookies-cream.jpg" class="card-img-top" alt="Helado Cookies & Cream" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="card-title">Cookies & Cream</h6>
+              <p class="card-text small">Vainilla con trozos de galletas oreo</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="card shadow-sm">
+            <img src="imagenes/helado-de-fresa.jpg" class="card-img-top" alt="Helado de Fresa Natural" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="card-title">Fresa Natural</h6>
+              <p class="card-text small">Helado de fresa con frutas frescas</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="card shadow-sm">
+            <img src="imagenes/helado-menta-chocolate.jpg" class="card-img-top" alt="Helado de Menta Chocolate" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="card-title">Menta Chocolate</h6>
+              <p class="card-text small">Combinación refrescante de menta y chocolate</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="card shadow-sm">
+            <img src="imagenes/helado-dulce-leche.jpg" class="card-img-top" alt="Helado de Dulce de Leche" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="card-title">Dulce de Leche</h6>
+              <p class="card-text small">Sabor tradicional cremoso y delicioso</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SECCIÓN DE TOPPINGS -->
+  <section id="toppings" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">Toppings</h2>
+      
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="table-responsive">
+            <table class="table table-hover">
+              <thead class="table-primary">
+                <tr>
+                  <th>Topping</th>
+                  <th>Precio</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Frutas Frescas</td>
+                  <td>$1.00</td>
+                </tr>
+                <tr>
+                  <td>Chocolates</td>
+                  <td>$0.75</td>
+                </tr>
+                <tr>
+                  <td>Frutos Secos</td>
+                  <td>$1.25</td>
+                </tr>
+                <tr>
+                  <td>Galletas</td>
+                  <td>$0.50</td>
+                </tr>
+                <tr>
+                  <td>Salsas Dulces</td>
+                  <td>$0.75</td>
+                </tr>
+                <tr>
+                  <td>Decoraciones</td>
+                  <td>$0.50</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          
+          <div class="text-center mt-4">
+            <div class="alert alert-info">
+              <strong>Combo Toppings:</strong> Elige hasta 3 toppings por solo $2.00
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE PRECIOS -->
+  <section id="precios" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">Precios y Promociones</h2>
+      
+      <div class="row">
+        <!-- Tabla de Precios -->
+        <div class="col-lg-8 mb-4">
+          <div class="card shadow">
+            <div class="card-header bg-primary text-white">
+              <h4 class="mb-0">Lista de Precios</h4>
+            </div>
+            <div class="card-body p-0">
+              <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                  <thead class="table-light">
+                    <tr>
+                      <th>Producto</th>
+                      <th>Precio Individual</th>
+                      <th>Precio Familiar</th>
+                      <th>Precio Especial</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Helado Individual</td>
+                      <td>$2.50 - $3.25</td>
+                      <td>$8.00 (4 porciones)</td>
+                      <td>$7.50 (4 porciones)</td>
+                    </tr>
+                    <tr>
+                      <td>Malteada</td>
+                      <td>$4.25 - $5.00</td>
+                      <td>$12.00 (3 malteadas)</td>
+                      <td>$10.50 (3 malteadas)</td>
+                    </tr>
+                    <tr>
+                      <td>Combo Helado + Malteada</td>
+                      <td>$6.00</td>
+                      <td>$18.00 (3 combos)</td>
+                      <td>$15.00 (3 combos)</td>
+                    </tr>
+                    <tr>
+                      <td>Helado para Eventos</td>
+                      <td>-</td>
+                      <td>$25.00 (10 porciones)</td>
+                      <td>$20.00 (10 porciones)</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Promociones -->
+        <div class="col-lg-4">
+          <div class="card shadow h-100">
+            <div class="card-header bg-success text-white">
+              <h4 class="mb-0">Promociones</h4>
+            </div>
+            <div class="card-body">
+              <div class="mb-3">
+                <h6 class="text-success">Martes de Descuento</h6>
+                <p class="small mb-0">20% de descuento en todos los helados los martes</p>
+              </div>
+              <div class="mb-3">
+                <h6 class="text-success">Happy Hour</h6>
+                <p class="small mb-0">2x1 en malteadas de 3:00 PM a 5:00 PM</p>
+              </div>
+              <div class="mb-3">
+                <h6 class="text-success">Estudiante</h6>
+                <p class="small mb-0">15% de descuento con carnet estudiantil</p>
+              </div>
+              <div class="mb-3">
+                <h6 class="text-success">Cumpleaños</h6>
+                <p class="small mb-0">Helado gratis en tu cumpleaños</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN SOBRE NOSOTROS -->
+  <section id="sobre-nosotros" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">Sobre Nosotros</h2>
+      
+      <div class="row align-items-center mb-5">
+        <div class="col-lg-6">
+          <h3 class="h4 mb-4">Nuestra Historia</h3>
+          <p class="lead">Heladería Kreisel Supra es una empresa familiar especializada en la elaboración de helados artesanales de la más alta calidad.</p>
+          <p>Desde 2020, nos hemos consolidado como líderes en el mercado local, ofreciendo productos únicos elaborados con ingredientes frescos y naturales. Nuestro compromiso es brindar una experiencia excepcional a cada cliente.</p>
+          <p>Utilizamos técnicas tradicionales de elaboración combinadas con innovación constante, garantizando la máxima calidad en cada producto que ofrecemos.</p>
+        </div>
+        <div class="col-lg-6">
+          <img src="imagenes/logo-ks.svg" alt="Nuestra Historia" class="img-fluid rounded shadow">
+        </div>
+      </div>
+      
+      <!-- Misión, Visión y Valores -->
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center border-0 shadow-sm">
+            <div class="card-body">
+              <div class="display-6 mb-3">●</div>
+              <h5 class="card-title">Misión</h5>
+              <p class="card-text">Elaborar helados artesanales de la más alta calidad utilizando ingredientes frescos y naturales, brindando una experiencia excepcional que supere las expectativas de nuestros clientes.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="card h-100 text-center border-0 shadow-sm">
+            <div class="card-body">
+              <div class="display-6 mb-3">●</div>
+              <h5 class="card-title">Visión</h5>
+              <p class="card-text">Ser reconocidos como la heladería premium líder en la región, destacando por nuestra innovación constante, calidad excepcional y compromiso con la satisfacción del cliente.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="card h-100 text-center border-0 shadow-sm">
+            <div class="card-body">
+              <div class="display-6 mb-3">★</div>
+              <h5 class="card-title">Valores</h5>
+              <p class="card-text">Excelencia en calidad, frescura en ingredientes, innovación constante, servicio al cliente excepcional y compromiso con la sostenibilidad ambiental.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Características especiales -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <h3 class="h4 mb-4 text-center">Nuestros Compromisos</h3>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div class="d-flex align-items-center">
+            <div class="flex-shrink-0">
+              <span class="badge bg-primary rounded-circle p-2">✓</span>
+            </div>
+            <div class="flex-grow-1 ms-3">
+              <h6 class="mb-1">Ingredientes Frescos</h6>
+              <small class="text-muted">Solo utilizamos ingredientes frescos y naturales</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div class="d-flex align-items-center">
+            <div class="flex-shrink-0">
+              <span class="badge bg-primary rounded-circle p-2">✓</span>
+            </div>
+            <div class="flex-grow-1 ms-3">
+              <h6 class="mb-1">Elaboración Artesanal</h6>
+              <small class="text-muted">Cada helado es preparado con técnicas tradicionales</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div class="d-flex align-items-center">
+            <div class="flex-shrink-0">
+              <span class="badge bg-primary rounded-circle p-2">✓</span>
+            </div>
+            <div class="flex-grow-1 ms-3">
+              <h6 class="mb-1">Sabores Únicos</h6>
+              <small class="text-muted">Ofrecemos sabores exclusivos y de temporada</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-3">
+          <div class="d-flex align-items-center">
+            <div class="flex-shrink-0">
+              <span class="badge bg-primary rounded-circle p-2">✓</span>
+            </div>
+            <div class="flex-grow-1 ms-3">
+              <h6 class="mb-1">Atención Personalizada</h6>
+              <small class="text-muted">Servicio al cliente de primera calidad</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE UBICACIÓN -->
+  <section id="ubicacion" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">Nuestra Ubicación</h2>
+      
+      <div class="row">
+        <div class="col-lg-6 mb-4">
+          <div class="card shadow h-100">
+            <div class="card-body">
+              <h4 class="card-title mb-4">Información de Contacto</h4>
+              
+              <div class="mb-4">
+                <h6 class="text-primary">Dirección:</h6>
+                <p class="mb-0">Calle Principal #123, Centro Histórico<br>León, Nicaragua</p>
+              </div>
+              
+              <div class="mb-4">
+                <h6 class="text-primary">Horarios de Atención:</h6>
+                <ul class="list-unstyled mb-0">
+                  <li><strong>Lunes - Viernes:</strong> 9:00 AM - 9:00 PM</li>
+                  <li><strong>Sábados:</strong> 9:00 AM - 10:00 PM</li>
+                  <li><strong>Domingos:</strong> 10:00 AM - 8:00 PM</li>
+                </ul>
+              </div>
+              
+              <div class="mb-4">
+                <h6 class="text-primary">Teléfonos:</h6>
+                <p class="mb-0">
+                  <a href="tel:+50589556632" class="text-decoration-none">+50589556632</a><br>
+                  <a href="tel:+50587654321" class="text-decoration-none">+505 8765-4321</a>
+                </p>
+              </div>
+              
+              <div class="mb-4">
+                <h6 class="text-primary">Redes Sociales:</h6>
+                <div class="d-flex gap-2">
+                  <a href="#" class="btn btn-outline-primary btn-sm">Facebook</a>
+                  <a href="#" class="btn btn-outline-primary btn-sm">Instagram</a>
+                  <a href="#" class="btn btn-outline-primary btn-sm">WhatsApp</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="card shadow h-100">
+            <div class="card-body p-0">
+              <h4 class="card-title p-3 mb-0">Mapa de Ubicación</h4>
+              <!-- Google Maps Embed -->
+              <div class="ratio ratio-16x9">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3896.2219694532632!2d-86.89575342414786!3d12.434926026415667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f711f003dae1d83%3A0xd80653431e8c6e5e!2sHelader%C3%ADa%20Gelatti!5e0!3m2!1ses-419!2sni!4v1759763841121!5m2!1ses-419!2sni" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Ubicación de Heladería Kreisel Supra">
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Instrucciones de llegada -->
+      <div class="row mt-4">
+        <div class="col-12">
+          <div class="card shadow">
+            <div class="card-body">
+              <h5 class="card-title">Cómo llegar</h5>
+              <div class="row">
+                <div class="col-md-6">
+                  <h6>Desde el Centro:</h6>
+                  <p class="small mb-0">Toma la Calle Principal hacia el norte, pasamos 3 cuadras después del parque central. Estamos en la esquina con la Calle de los Helados.</p>
+                </div>
+                <div class="col-md-6">
+                  <h6>Transporte Público:</h6>
+                  <p class="small mb-0">Rutas Oscar Pérez y Villa Soberana.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-light py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-3">Heladería Kreisel Supra</h5>
+          <p class="small">Heladería Kreisel Supra - Especialistas en helados artesanales premium desde 2020. Calidad, frescura y sabor excepcional en cada producto.</p>
+        </div>
+        
+        <div class="col-lg-4 mb-4">
+          <h6 class="mb-3">Enlaces Rápidos</h6>
+          <ul class="list-unstyled">
+            <li><a href="#menu" class="text-light text-decoration-none small">Nuestro Menú</a></li>
+            <li><a href="#precios" class="text-light text-decoration-none small">Precios</a></li>
+            <li><a href="#sobre-nosotros" class="text-light text-decoration-none small">Sobre Nosotros</a></li>
+            <li><a href="#ubicacion" class="text-light text-decoration-none small">Ubicación</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-4 mb-4">
+          <h6 class="mb-3">Contacto</h6>
+          <p class="small mb-1">Calle Principal #123, Centro Histórico</p>
+          <p class="small mb-1">+50589556632</p>
+          <p class="small mb-1">info@kreiselsupra.com</p>
+          <div class="d-flex gap-2 mt-2">
+            <a href="#" class="btn btn-outline-light btn-sm">Facebook</a>
+            <a href="#" class="btn btn-outline-light btn-sm">Instagram</a>
+          </div>
+        </div>
+      </div>
+      
+      <hr class="my-4">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="small mb-0">&copy; 2024 Heladería Kreisel Supra. Todos los derechos reservados.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="small mb-0">Hecho con amor para nuestros clientes</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+</body>
+</html>
